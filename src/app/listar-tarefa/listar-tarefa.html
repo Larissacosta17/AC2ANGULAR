@@ -1,0 +1,28 @@
+<h1>Lista de Tarefas</h1>
+
+
+
+
+
+<button (click)="enviar()"></button>
+
+<ul>
+  @for (tarefa of tarefas; track $index) {
+    <li>
+      
+      <p [class.ativo]="ativo" [class.inativo]="!ativo">
+        {{ tarefa }}
+      <button class="conclu" (click)="ativo = !ativo">Concluir</button>
+      <button class="remove" (click)="removerTarefa($index)">Remover</button>
+      </p>
+         
+    </li>
+  } 
+</ul>
+
+
+<br/>
+
+<div class="link">
+  <a routerLink="/cadastrar">Cadastrar nova tarefa</a>
+</div>

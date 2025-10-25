@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+}
+
+
+button.remove{
+    color: rgb(255, 42, 0);
+}
+
+button.conclu{
+    color: rgb(0, 4, 255);
+}
+
+ul{
+    text-align: center;
+}
+
+li{
+font-family:  yellow;
+background-color: yellow;
+max-width: 50%;
+text-align: center;
+}
+
+
+.inativo{
+    text-decoration-line: line-through;
+}
